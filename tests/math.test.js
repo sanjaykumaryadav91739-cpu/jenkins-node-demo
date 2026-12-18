@@ -2,7 +2,8 @@ const {
     add,
     subtract,
     calculateDiscount,
-    multiply
+    multiply,
+    mod
 } = require("../src/math");
 
 describe("Math utilities", () => {
