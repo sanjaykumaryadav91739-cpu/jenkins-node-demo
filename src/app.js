@@ -41,4 +41,14 @@ app.get("/api/multiply", (req, res) => {
     });
 });
 
+app.get("/api/mod", (req, res) => {
+    const a = Number(req.query.a);
+    const b = Number(req.query.b);
+
+    if (b === 0) {
+        return res.status(400).json({ error: "Cannot divide by zero" });
+    }
+
+    res.json({ result: mod(a, b) });
+});
 module.exports = app;
