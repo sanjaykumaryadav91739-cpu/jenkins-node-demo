@@ -1,5 +1,5 @@
 const express = require("express");
-const { add, multiply } = require("./math");
+const { add, multiply ,mod} = require("./math");
 
 const app = express();
 
