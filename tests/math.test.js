@@ -29,4 +29,8 @@ describe("Math utilities", () => {
     test("multiply two numbers", () => {
         expect(multiply(10, 2)).toBe(20);
     });
+
+    test("mod two numbers", () => {
+        expect(mod(10, 2)).toBe(0);
+    });
 });
