@@ -31,6 +31,6 @@ describe("Math utilities", () => {
     });
 
     test("mod two numbers", () => {
-        expect(mod(10, 2)).toBe(0);
+        expect(mod(10, 3)).toBe(1);
     });
 });
